@@ -1,0 +1,72 @@
+@reference "../index.css";
+
+/* Halaman Login & Register Pasien (awalan class: auth-) */
+@layer components {
+  .auth-page {
+    @apply min-h-dvh flex items-center justify-center p-5 bg-linear-to-br from-teal-700 to-brand;
+  }
+  .auth-card {
+    @apply bg-white rounded-2xl shadow-2xl w-full max-w-115 p-6 sm:p-9;
+  }
+  .auth-header {
+    @apply text-center mb-7;
+  }
+  .auth-title {
+    @apply text-2xl font-bold text-slate-800 mb-1.5;
+  }
+  .auth-subtitle {
+    @apply text-sm text-slate-500;
+  }
+
+  /* Kolom form */
+  .auth-field {
+    @apply mb-4;
+  }
+  .auth-input-wrap {
+    @apply relative;
+  }
+  .auth-input {
+    @apply w-full px-4 py-3 text-sm text-slate-800 border-2 border-slate-200 rounded-lg outline-hidden transition placeholder:text-slate-400 focus:border-teal-700 focus:ring-4 focus:ring-teal-700/20;
+  }
+  .auth-input-password {
+    @apply pr-12;
+  }
+  .auth-input::-ms-reveal,
+  .auth-input::-ms-clear {
+    display: none;
+  }
+  .auth-input-error {
+    @apply border-red-600 focus:border-red-600 focus:ring-red-600/20;
+  }
+  .auth-toggle {
+    @apply absolute top-1/2 right-1.5 -translate-y-1/2 p-2.5 text-slate-500 hover:text-teal-700;
+  }
+  .auth-error {
+    @apply block text-xs text-red-600 mt-1.5;
+  }
+
+  /* Tombol & tautan */
+  .auth-button {
+    @apply w-full mt-2 py-3 rounded-lg font-bold text-white bg-linear-to-br from-teal-700 to-brand transition-opacity duration-300 hover:opacity-90 disabled:opacity-60 disabled:cursor-not-allowed;
+  }
+  .auth-footer {
+    @apply text-center text-sm text-slate-500 mt-5;
+  }
+  .auth-link {
+    @apply text-brand font-medium hover:underline;
+  }
+
+  /* Warna per portal (pasien memakai warna bawaan) */
+  .auth-page-doctor {
+    @apply from-brand to-accent;
+  }
+  .auth-page-doctor .auth-button {
+    @apply from-brand to-accent;
+  }
+  .auth-page-admin {
+    @apply from-slate-800 to-brand;
+  }
+  .auth-page-admin .auth-button {
+    @apply from-slate-800 to-brand;
+  }
+}

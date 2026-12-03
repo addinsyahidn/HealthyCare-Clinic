@@ -1,0 +1,102 @@
+@reference "../index.css";
+
+/* Navbar & Sidebar: dipakai bersama oleh beberapa role */
+@layer components {
+  /* ===== Navbar atas ===== */
+  .navbar {
+    @apply bg-white shadow-md sticky top-0 z-50;
+  }
+  .navbar-inner {
+    @apply flex flex-wrap items-center justify-between gap-3 max-w-300 mx-auto px-5 py-4;
+  }
+  .navbar-brand {
+    @apply text-2xl font-bold text-brand;
+  }
+  .navbar-brand span {
+    @apply text-accent;
+  }
+  .navbar-links {
+    @apply flex flex-wrap items-center gap-5;
+  }
+  .navbar-link {
+    @apply text-slate-600 font-medium transition-colors duration-300 hover:text-brand;
+  }
+  .navbar-link.active {
+    @apply text-brand;
+  }
+  .navbar-user {
+    @apply text-sm text-slate-500;
+  }
+  .navbar-logout {
+    @apply px-4 py-2 rounded-lg bg-red-600 text-white text-sm font-medium transition-colors duration-300 hover:bg-red-700;
+  }
+
+  /* ===== Sidebar samping ===== */
+  .sidebar {
+    @apply w-full md:w-64 md:sticky md:top-0 md:h-dvh md:self-start shrink-0 flex flex-col bg-white border-b md:border-b-0 md:border-r border-slate-200;
+  }
+  .sidebar-brand {
+    @apply px-5 py-5 text-2xl font-bold text-brand;
+  }
+  .sidebar-brand span {
+    @apply text-accent;
+  }
+  .sidebar-nav {
+    @apply flex flex-row md:flex-col flex-wrap gap-1 p-3 md:flex-1;
+  }
+  .sidebar-link {
+    @apply px-4 py-2.5 rounded-lg text-slate-600 font-medium transition-colors duration-300 hover:bg-sky-50 hover:text-brand;
+  }
+  .sidebar-link.active {
+    @apply bg-sky-50 text-brand;
+  }
+  .sidebar-footer {
+    @apply p-4 border-t border-slate-200;
+  }
+  .sidebar-user {
+    @apply text-sm text-slate-500 mb-2;
+  }
+  .sidebar-logout {
+    @apply w-full px-4 py-2 rounded-lg bg-red-600 text-white text-sm font-medium transition-colors duration-300 hover:bg-red-700;
+  }
+
+  /* ===== Lencana status janji ===== */
+  .status-scheduled {
+    @apply bg-sky-50 text-sky-700;
+  }
+  .status-confirmed {
+    @apply bg-green-50 text-green-700;
+  }
+  .status-checked-in {
+    @apply bg-amber-50 text-amber-700;
+  }
+  .status-completed {
+    @apply bg-slate-100 text-slate-700;
+  }
+  .status-cancelled {
+    @apply bg-red-50 text-red-700;
+  }
+  .status-no-show {
+    @apply bg-orange-50 text-orange-700;
+  }
+
+  /* ===== Lencana pembayaran ===== */
+  .payment-unpaid {
+    @apply bg-amber-50 text-amber-700;
+  }
+  .payment-pending {
+    @apply bg-sky-50 text-sky-700;
+  }
+  .payment-paid {
+    @apply bg-green-50 text-green-700;
+  }
+  .payment-failed {
+    @apply bg-red-50 text-red-700;
+  }
+  .payment-expired {
+    @apply bg-slate-100 text-slate-500;
+  }
+  .payment-refunded {
+    @apply bg-orange-50 text-orange-700;
+  }
+}
