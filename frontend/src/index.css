@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/* Font bawaan seluruh aplikasi */
+@theme {
+  --font-sans: "Roboto", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Token warna utama dan aksen (nilai -700/-800 untuk kontras WCAG AA) */
+@theme inline {
+  --color-brand: var(--color-sky-700);
+  --color-brand-dark: var(--color-sky-800);
+  --color-accent: var(--color-green-700);
+  --color-accent-dark: var(--color-green-800);
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-800;
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+}
