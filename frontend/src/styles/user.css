@@ -1,0 +1,92 @@
+@reference "../index.css";
+
+/* Tampilan Pasien (awalan class: user-) */
+@layer components {
+  .user-layout {
+    @apply min-h-dvh bg-slate-50;
+  }
+  .user-content {
+    @apply max-w-300 mx-auto px-5 py-8;
+  }
+  .user-title {
+    @apply text-3xl font-bold text-slate-900 mb-2;
+  }
+  .user-subtitle {
+    @apply text-slate-500;
+  }
+  .user-page-header {
+    @apply flex flex-wrap items-start justify-between gap-3 mb-6;
+  }
+  .user-card {
+    @apply bg-white rounded-xl border border-slate-200 shadow-sm;
+  }
+
+  /* Beranda: filter dan daftar dokter */
+  .user-filter-bar {
+    @apply flex flex-wrap gap-2 mb-6;
+  }
+  .user-filter-button {
+    @apply px-4 py-2 rounded-full border border-slate-300 bg-white text-slate-600 text-sm font-medium transition-colors duration-300 hover:border-brand hover:text-brand;
+  }
+  .user-filter-button-active {
+    @apply bg-brand border-brand text-white hover:text-white;
+  }
+  .user-doctor-grid {
+    @apply grid gap-6 sm:grid-cols-2 lg:grid-cols-3;
+  }
+
+  /* Form janji */
+  .user-form {
+    @apply max-w-2xl p-5 md:p-6;
+  }
+  .user-field {
+    @apply mb-4;
+  }
+  .user-input-readonly {
+    @apply bg-slate-100 text-slate-600 cursor-not-allowed;
+  }
+  .user-help {
+    @apply text-xs text-slate-500 mt-1.5;
+  }
+  .user-error {
+    @apply text-xs text-red-600 mt-1.5;
+  }
+  .user-info-box {
+    @apply mt-2 rounded-lg bg-sky-50 px-3 py-2 text-sm text-slate-600;
+  }
+  .user-slot-grid {
+    @apply grid grid-cols-3 sm:grid-cols-4 gap-2;
+  }
+  .user-slot {
+    @apply px-2 py-2 rounded-lg border border-slate-300 bg-white text-sm font-medium text-slate-700 transition-colors duration-300 hover:border-brand hover:text-brand;
+  }
+  .user-slot-active {
+    @apply bg-brand border-brand text-white hover:text-white;
+  }
+
+  /* Riwayat janji */
+  .user-appointment-list {
+    @apply flex flex-col gap-4;
+  }
+  .user-appointment {
+    @apply flex flex-col sm:flex-row gap-4 p-4 bg-white rounded-xl border border-slate-200;
+  }
+  .user-appointment-photo {
+    @apply w-16 h-16 rounded-full object-cover bg-slate-100 shrink-0;
+  }
+  .user-appointment-actions {
+    @apply flex flex-row sm:flex-col gap-2 self-start;
+  }
+  .user-appointment-body {
+    @apply flex-1 min-w-0;
+  }
+  .user-appointment-name {
+    @apply text-lg font-bold text-slate-800;
+  }
+  .user-appointment-time {
+    @apply mt-1 text-sm font-medium text-slate-700;
+  }
+  .user-appointment-meta {
+    @apply mt-1 text-sm text-slate-500;
+  }
+}
