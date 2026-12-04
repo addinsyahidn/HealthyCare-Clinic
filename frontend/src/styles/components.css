@@ -1,0 +1,67 @@
+@reference "../index.css";
+
+/* Komponen UI bersama: tombol, alert, input, label, badge, kartu statistik, dan modal */
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-lg bg-brand text-white text-sm font-medium transition-colors duration-300 hover:bg-brand-dark disabled:opacity-60 disabled:cursor-not-allowed;
+  }
+  .btn-sm {
+    @apply px-3 py-1.5;
+  }
+  .btn-green {
+    @apply bg-accent hover:bg-accent-dark;
+  }
+  .btn-red {
+    @apply bg-red-600 hover:bg-red-700;
+  }
+  .btn-outline {
+    @apply bg-white text-slate-600 border border-slate-300 hover:bg-slate-50;
+  }
+
+  .alert {
+    @apply rounded-lg px-4 py-3 text-sm mb-4;
+  }
+  .alert-success {
+    @apply bg-green-50 text-green-700 border border-green-200;
+  }
+  .alert-error {
+    @apply bg-red-50 text-red-700 border border-red-200;
+  }
+
+  .label {
+    @apply block text-sm font-medium text-slate-700 mb-1.5;
+  }
+  .input {
+    @apply w-full px-3 py-2.5 text-sm text-slate-800 bg-white border border-slate-300 rounded-lg outline-hidden transition placeholder:text-slate-400 focus:border-brand focus:ring-4 focus:ring-brand/20;
+  }
+  .input-error {
+    @apply border-red-600 focus:border-red-600 focus:ring-red-600/20;
+  }
+
+  .badge {
+    @apply inline-block px-3 py-1 rounded-full text-xs font-medium;
+  }
+
+  .stat-card {
+    @apply bg-white rounded-xl border border-slate-200 p-5;
+  }
+  .stat-value {
+    @apply text-3xl font-bold text-brand;
+  }
+  .stat-label {
+    @apply text-sm text-slate-500 mt-1;
+  }
+
+  .modal-overlay {
+    @apply fixed inset-0 z-1000 flex items-center justify-center bg-slate-900/60 backdrop-blur-xs p-4;
+  }
+  .modal-box {
+    @apply bg-white rounded-xl shadow-xl border border-slate-200 py-6 px-5 w-full max-h-[90vh] overflow-y-auto;
+  }
+  .modal-title {
+    @apply text-slate-900 font-bold text-xl;
+  }
+  .modal-actions {
+    @apply flex gap-3 mt-5;
+  }
+}

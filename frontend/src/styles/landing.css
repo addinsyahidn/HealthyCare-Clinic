@@ -1,0 +1,204 @@
+@reference "../index.css";
+
+/* Halaman Landing Page publik (awalan class: landing-) */
+@layer components {
+  .landing-page {
+    @apply min-h-dvh bg-slate-50 text-slate-800;
+  }
+
+  /* Header & navigasi */
+  .landing-header {
+    @apply bg-white shadow-md sticky top-0 z-50;
+  }
+  .landing-nav {
+    @apply flex flex-wrap justify-between items-center gap-3 max-w-300 mx-auto px-5 py-4;
+  }
+  .landing-brand {
+    @apply text-2xl font-bold text-brand;
+  }
+  .landing-brand span {
+    @apply text-accent;
+  }
+  .landing-toggle {
+    @apply p-2 rounded-lg text-slate-700 hover:bg-slate-100 md:hidden;
+  }
+  .landing-menu {
+    @apply hidden w-full flex-col gap-2 pt-3 border-t border-slate-100 md:flex md:w-auto md:flex-row md:items-center md:gap-5 md:pt-0 md:border-t-0;
+  }
+  .landing-menu.open {
+    @apply flex;
+  }
+  .landing-menu-link {
+    @apply block py-1.5 md:py-0 text-slate-600 font-medium transition-colors duration-300 hover:text-brand;
+  }
+  .landing-auth-actions {
+    @apply flex flex-wrap items-center gap-2 pt-2 md:pt-0 md:ml-2;
+  }
+
+  /* Hero */
+  .landing-hero {
+    @apply bg-linear-to-br from-brand-dark to-brand min-h-[70vh] py-14 px-5 flex items-center justify-center text-center text-white;
+  }
+  .landing-hero-content {
+    @apply max-w-2xl mx-auto;
+  }
+  .landing-hero h1 {
+    @apply text-3xl md:text-5xl font-bold mb-4 leading-tight;
+  }
+  .landing-hero p {
+    @apply text-base md:text-lg text-sky-50 mb-8;
+  }
+  .landing-hero-actions {
+    @apply flex flex-wrap justify-center gap-3;
+  }
+  .landing-cta {
+    @apply inline-flex items-center justify-center gap-2 bg-accent text-white px-7 py-3 rounded-full font-bold shadow-lg transition-all duration-300 hover:bg-accent-dark hover:-translate-y-0.5;
+  }
+  .landing-cta-secondary {
+    @apply inline-flex items-center justify-center gap-2 bg-white/15 text-white border border-white/40 px-7 py-3 rounded-full font-medium transition-all duration-300 hover:bg-white/25;
+  }
+
+  /* Bagian konten umum */
+  .landing-section {
+    @apply py-16 px-5 max-w-300 mx-auto;
+  }
+  .landing-section-header {
+    @apply text-center mb-10 max-w-2xl mx-auto;
+  }
+  .landing-section-header h2 {
+    @apply text-3xl font-bold text-slate-900 mb-2.5;
+  }
+  .landing-section-header p {
+    @apply text-slate-500 text-base;
+  }
+
+  /* Layanan */
+  .landing-service-grid {
+    @apply grid gap-6 sm:grid-cols-2 lg:grid-cols-3;
+  }
+  .landing-service-card {
+    @apply bg-white rounded-xl text-center border border-slate-200 px-5 py-7 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-brand flex flex-col items-center;
+  }
+  .landing-service-icon {
+    @apply w-18 h-18 rounded-full mx-auto mb-4 p-3 flex items-center justify-center;
+  }
+  .landing-service-icon-sky {
+    @apply bg-sky-50 shadow-sm;
+  }
+  .landing-service-icon-green {
+    @apply bg-green-50 shadow-sm;
+  }
+  .landing-service-icon img {
+    @apply w-full h-full object-contain;
+  }
+  .landing-service-card h3 {
+    @apply mb-2 font-bold text-xl text-slate-800;
+  }
+  .landing-service-card p {
+    @apply text-sm text-slate-500 mb-5 flex-1;
+  }
+
+  /* Filter dokter */
+  .landing-filter-bar {
+    @apply flex flex-wrap justify-center gap-2 mb-8;
+  }
+  .landing-filter-btn {
+    @apply px-5 py-2 rounded-full border border-slate-300 bg-white text-slate-600 text-sm font-medium transition-colors duration-300 hover:border-brand hover:text-brand;
+  }
+  .landing-filter-btn-active {
+    @apply bg-brand border-brand text-white hover:text-white;
+  }
+  .landing-doctor-grid {
+    @apply grid gap-6 sm:grid-cols-2 lg:grid-cols-3;
+  }
+
+  /* Jam layanan & kontak */
+  .landing-contact-grid {
+    @apply grid gap-6 md:grid-cols-3;
+  }
+  .landing-info-card {
+    @apply bg-white rounded-xl border border-slate-200 p-6 transition-all duration-300 hover:shadow-lg hover:border-brand;
+  }
+  .landing-info-card h3 {
+    @apply font-bold text-xl text-slate-800 mb-4;
+  }
+  .landing-info-icon {
+    @apply w-16 h-16 rounded-full flex items-center justify-center mb-4;
+  }
+  .landing-info-icon-sky {
+    @apply bg-sky-50 text-brand;
+  }
+  .landing-info-icon-green {
+    @apply bg-green-50 text-accent;
+  }
+  .landing-hours-list {
+    @apply text-sm text-slate-600;
+  }
+  .landing-hours-list li {
+    @apply flex justify-between py-2 border-b border-slate-100 last:border-b-0;
+  }
+  .landing-hours-value {
+    @apply font-medium text-slate-800;
+  }
+  .landing-hours-closed {
+    @apply font-medium text-red-600;
+  }
+  .landing-hours-note {
+    @apply text-xs text-slate-500 mt-4;
+  }
+  .landing-contact-list {
+    @apply text-sm text-slate-600 flex flex-col gap-3;
+  }
+  .landing-contact-label {
+    @apply block font-medium text-slate-800;
+  }
+  .landing-contact-list a {
+    @apply text-brand hover:underline;
+  }
+  .landing-cta-card {
+    @apply bg-brand text-white rounded-xl p-6 flex flex-col justify-center items-center text-center;
+  }
+  .landing-cta-card h3 {
+    @apply font-bold text-xl mb-2;
+  }
+  .landing-cta-card p {
+    @apply text-sm text-sky-50 mb-5;
+  }
+  .landing-cta-card-btn {
+    @apply inline-flex items-center justify-center bg-accent text-white px-6 py-2.5 rounded-full font-bold transition-all duration-300 hover:bg-accent-dark hover:-translate-y-0.5;
+  }
+
+  /* FAQ */
+  .landing-faq {
+    @apply py-16 px-5 max-w-200 mx-auto;
+  }
+  .landing-faq-list {
+    @apply flex flex-col gap-3;
+  }
+  .landing-faq-item {
+    @apply bg-white border border-slate-200 rounded-xl overflow-hidden transition-colors duration-300 hover:border-brand;
+  }
+  .landing-faq-item summary {
+    @apply flex justify-between items-center gap-3 cursor-pointer list-none px-5 py-4 font-medium text-slate-800;
+  }
+  .landing-faq-item summary::-webkit-details-marker {
+    display: none;
+  }
+  .landing-faq-icon {
+    @apply text-brand shrink-0 transition-transform duration-300;
+  }
+  .landing-faq-item[open] .landing-faq-icon {
+    @apply rotate-45;
+  }
+  .landing-faq-item p {
+    @apply px-5 pb-4 text-slate-600 text-sm leading-relaxed;
+  }
+
+  /* Footer */
+  .landing-footer {
+    @apply bg-white border-t border-slate-200 py-8 px-5 text-sm text-slate-500;
+  }
+  .landing-footer-inner {
+    @apply max-w-300 mx-auto text-center;
+  }
+}
