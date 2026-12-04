@@ -1,0 +1,74 @@
+@reference "../index.css";
+
+/* Tampilan Dokter (awalan class: doctor-) */
+@layer components {
+  .doctor-layout {
+    @apply min-h-dvh bg-slate-50;
+  }
+  .doctor-content {
+    @apply max-w-300 mx-auto px-5 py-8;
+  }
+  .doctor-title {
+    @apply text-3xl font-bold text-slate-900 mb-2;
+  }
+  .doctor-subtitle {
+    @apply text-slate-500;
+  }
+
+  /* Kartu ringkasan */
+  .doctor-summary {
+    @apply grid gap-4 sm:grid-cols-3 mb-6;
+  }
+
+  /* Penyaring tanggal dan status */
+  .doctor-toolbar {
+    @apply flex flex-wrap items-end gap-x-6 gap-y-3 mb-4;
+  }
+  .doctor-field {
+    @apply flex flex-col;
+  }
+  .doctor-date-controls {
+    @apply flex flex-wrap items-center gap-2;
+  }
+  .doctor-input {
+    @apply w-auto py-2;
+  }
+  .doctor-icon-button {
+    @apply p-2 rounded-lg border border-slate-300 bg-white text-slate-600 transition-colors duration-300 hover:bg-slate-50 disabled:opacity-60 disabled:cursor-not-allowed;
+  }
+  .doctor-date-heading {
+    @apply text-lg font-bold text-slate-800 mb-3;
+  }
+  .doctor-help {
+    @apply text-sm text-slate-500 mb-3;
+  }
+
+  /* Daftar antrean */
+  .doctor-queue {
+    @apply flex flex-col gap-3;
+  }
+  .doctor-appointment {
+    @apply flex flex-col md:flex-row md:items-center gap-3 md:gap-4 p-4 bg-white rounded-xl border border-slate-200;
+  }
+  .doctor-appointment-schedule {
+    @apply md:w-28 shrink-0;
+  }
+  .doctor-appointment-date {
+    @apply text-xs font-medium text-slate-500 mb-0.5;
+  }
+  .doctor-appointment-time {
+    @apply text-2xl font-bold text-brand;
+  }
+  .doctor-appointment-body {
+    @apply flex-1 min-w-0;
+  }
+  .doctor-appointment-name {
+    @apply text-lg font-bold text-slate-800;
+  }
+  .doctor-appointment-complaint {
+    @apply mt-1 text-sm text-slate-500 truncate;
+  }
+  .doctor-appointment-actions {
+    @apply flex flex-wrap gap-2;
+  }
+}

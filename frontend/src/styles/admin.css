@@ -1,0 +1,123 @@
+@reference "../index.css";
+
+/* Tampilan Admin (awalan class: admin-) */
+@layer components {
+  .admin-layout {
+    @apply flex flex-col md:flex-row min-h-dvh bg-slate-50;
+  }
+  .admin-content {
+    @apply flex-1 min-w-0 p-6 md:p-8;
+  }
+  .admin-title {
+    @apply text-3xl font-bold text-slate-900 mb-2;
+  }
+  .admin-subtitle {
+    @apply text-slate-500;
+  }
+  .admin-page-header {
+    @apply flex flex-wrap items-start justify-between gap-3 mb-6;
+  }
+
+  /* Kartu & tombol khusus admin */
+  .admin-card {
+    @apply bg-white rounded-xl border border-slate-200 shadow-sm;
+  }
+  .admin-back {
+    @apply inline-flex items-center gap-1.5 mb-4 text-sm font-medium text-slate-600 hover:text-brand;
+  }
+  .admin-icon-button {
+    @apply p-2.5 rounded-lg text-red-600 hover:bg-red-50;
+  }
+
+  /* Tabel */
+  .admin-table-wrap {
+    @apply overflow-x-auto;
+  }
+  .admin-table {
+    @apply w-full text-left text-sm;
+  }
+  .admin-table th {
+    @apply px-4 py-3 font-medium text-slate-700 bg-slate-50 border-b border-slate-200 whitespace-nowrap;
+  }
+  .admin-table td {
+    @apply px-4 py-3 text-slate-600 border-b border-slate-100 align-middle;
+  }
+  .admin-photo {
+    @apply w-12 h-12 rounded-full object-cover bg-slate-100;
+  }
+  .admin-photo-large {
+    @apply w-28 h-28 rounded-2xl object-cover bg-slate-100 border border-slate-200;
+  }
+  .admin-badge-active {
+    @apply bg-green-50 text-green-700;
+  }
+  .admin-badge-inactive {
+    @apply bg-slate-100 text-slate-500;
+  }
+
+  /* Form */
+  .admin-form {
+    @apply max-w-3xl;
+  }
+  .admin-section {
+    @apply p-5 md:p-6 mb-5;
+  }
+  .admin-section-title {
+    @apply text-lg font-bold text-slate-800 mb-4;
+  }
+  .admin-grid {
+    @apply grid gap-x-4 sm:grid-cols-2;
+  }
+  .admin-field {
+    @apply mb-4;
+  }
+  .admin-help {
+    @apply text-xs text-slate-500 mt-1.5;
+  }
+  .admin-error {
+    @apply text-xs text-red-600 mt-1.5;
+  }
+  .admin-chip {
+    @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sky-50 text-sky-700 text-xs font-medium border border-sky-100;
+  }
+  .admin-schedule-row {
+    @apply grid grid-cols-2 sm:grid-cols-[1.2fr_1fr_auto_1fr_auto] items-center gap-2 mb-2;
+  }
+  .admin-dropzone {
+    @apply flex-1 min-w-60 flex flex-col items-center gap-2 p-5 text-center rounded-xl border-2 border-dashed border-slate-300 bg-slate-50 transition-colors;
+  }
+  .admin-dropzone-active {
+    @apply border-sky-500 bg-sky-50;
+  }
+  .admin-dropzone-error {
+    @apply border-red-400;
+  }
+  .admin-dropzone-text {
+    @apply text-sm text-slate-500;
+  }
+  .admin-dropzone-file {
+    @apply text-xs font-medium text-slate-700 break-all;
+  }
+
+  /* Dashboard: kartu angka */
+  .admin-stat-grid {
+    @apply grid gap-4 sm:grid-cols-2 lg:grid-cols-3;
+  }
+  .admin-stat {
+    @apply text-left transition-all duration-300 hover:border-brand hover:shadow-md;
+  }
+
+  /* Penyaring di atas tabel */
+  .admin-toolbar {
+    @apply flex flex-wrap items-end gap-x-4 gap-y-3 mb-4;
+  }
+  .admin-filter {
+    @apply flex flex-col min-w-40;
+  }
+  .admin-payment-cell {
+    @apply flex flex-col items-start gap-1;
+  }
+  .admin-muted {
+    @apply text-xs text-slate-500;
+  }
+}
