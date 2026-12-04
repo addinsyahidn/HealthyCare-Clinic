@@ -1,5 +1,5 @@
-// Creates the first admin account from ADMIN_EMAIL and ADMIN_PASSWORD in .env
-// Run: npm run seed:admin
+// Membuat akun admin pertama dari ADMIN_EMAIL dan ADMIN_PASSWORD di .env
+// Jalankan: npm run seed:admin
 import bcrypt from "bcryptjs";
 import pool from "../db.js";
 

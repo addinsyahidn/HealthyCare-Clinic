@@ -1,4 +1,4 @@
-// Validates and cleans the patient registration body
+// Memeriksa dan membersihkan data pendaftaran pasien
 export default function validateRegister(req, res, next) {
   const body = req.body || {};
   const errors = {};
@@ -8,7 +8,7 @@ export default function validateRegister(req, res, next) {
   const phone = String(body.phone ?? "").replace(/[\s-]/g, "");
   const password = String(body.password ?? "");
 
-  // Name: required, no digits or symbols
+  // Nama: wajib, tanpa angka atau simbol
   if (fullName === "") {
     errors.full_name = "Nama lengkap wajib diisi.";
   } else if (!/^[\p{L}][\p{L}\s.'-]*$/u.test(fullName)) {

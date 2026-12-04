@@ -2,7 +2,7 @@ import bcrypt from "bcryptjs";
 import jwt from "jsonwebtoken";
 import pool from "../db.js";
 
-// Base query: user + display name from patients/doctors
+// Query dasar: data akun + nama tampilan dari tabel pasien/dokter
 const USER_QUERY = `
   SELECT u.id, u.email, u.password_hash, u.role,
          COALESCE(p.full_name, d.full_name, 'Admin') AS name,
@@ -19,7 +19,7 @@ function createToken(user) {
   });
 }
 
-// POST /api/auth/register  (patients only)
+// POST /api/auth/register  (khusus pasien)
 export async function register(req, res) {
   const { full_name, email, phone, password } = req.body;
   const passwordHash = await bcrypt.hash(password, 10);
@@ -52,7 +52,7 @@ export async function register(req, res) {
   } catch (error) {
     if (began) await client.query("ROLLBACK");
 
-    // 23505 = unique violation (email already used)
+    // 23505 = pelanggaran data unik (email sudah dipakai)
     if (error.code === "23505") {
       return res.status(409).json({
         message: "Email sudah terdaftar.",
@@ -100,7 +100,7 @@ export async function login(req, res) {
   });
 }
 
-// GET /api/auth/me  (needs token)
+// GET /api/auth/me  (butuh token)
 export async function me(req, res) {
   const result = await pool.query(`${USER_QUERY} WHERE u.id = $1`, [req.user.id]);
   const user = result.rows[0];

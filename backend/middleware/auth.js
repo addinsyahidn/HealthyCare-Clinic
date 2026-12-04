@@ -1,6 +1,6 @@
 import jwt from "jsonwebtoken";
 
-// Verify the JWT from "Authorization: Bearer <token>"
+// Memeriksa JWT dari header "Authorization: Bearer <token>"
 export function authenticate(req, res, next) {
   const header = req.headers.authorization || "";
   const [type, token] = header.split(" ");
@@ -19,7 +19,7 @@ export function authenticate(req, res, next) {
   }
 }
 
-// Allow only certain roles, e.g. authorize("admin", "doctor")
+// Hanya mengizinkan peran tertentu, misalnya authorize("admin", "doctor")
 export function authorize(...roles) {
   return (req, res, next) => {
     if (!roles.includes(req.user?.role)) {
